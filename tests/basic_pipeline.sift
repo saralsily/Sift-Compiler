@@ -1,0 +1,11 @@
+analysis BasicPipeline
+load students from "students.csv" with (name text, age number, grade number, major text)
+let average = mean(students.grade)
+let total = sum(students.grade)
+let label = "Average grade: " + average + 1
+show label
+show total
+keep students where grade >= 90
+sort students by grade desc
+show students
+end
