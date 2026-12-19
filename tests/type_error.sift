@@ -1,4 +1,0 @@
-analysis TypeErrorExample
-let amount = 10
-amount = "ten"
-end

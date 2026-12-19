@@ -1,0 +1,8 @@
+analysis type_error_test
+
+let age = 20
+age = "Hello"
+
+show age
+
+end

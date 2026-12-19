@@ -1,0 +1,7 @@
+analysis line_plot_test
+
+load sales from "sales.csv" with (age number, name text, sales number)
+
+plot line sales sales by age
+
+end

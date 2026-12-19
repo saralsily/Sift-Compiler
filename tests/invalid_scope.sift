@@ -1,0 +1,9 @@
+analysis block_scope_test
+
+if 10 > 5 then
+    let secret = 100
+done
+
+show secret
+
+end

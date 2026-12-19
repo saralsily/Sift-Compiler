@@ -1,0 +1,11 @@
+analysis if_test
+
+let age = 35
+
+if age > 30 then
+    show "Age is above 30"
+otherwise
+    show "Age is 30 or below"
+done
+
+end

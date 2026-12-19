@@ -1,0 +1,10 @@
+analysis basic
+let first = 10
+let second = 20
+let result = first + second
+let greeting = "Hello"
+let name = "Mona"
+let message = greeting + name
+show result
+show message
+end
